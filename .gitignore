@@ -1,0 +1,57 @@
+# === Python System Files ===
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Virtual Environment ===
+# Loại bỏ thư mục venv để không đẩy hàng GB thư viện lên GitHub
+venv/
+ENV/
+env/
+.venv/
+
+# === Environment Variables & Secrets ===
+# CỰC KỲ QUAN TRỌNG: Không bao giờ đẩy file .env chứa API Key lên GitHub
+.env
+.env.local
+.env.*
+secrets.toml
+
+# === Data & Cache (Dựa trên cấu trúc thư mục của bạn) ===
+# Loại bỏ toàn bộ các file JSON cào về hoặc cache để tránh làm nặng Repo
+data/fixtures/
+data/standing/
+data/standings/
+data/*.json
+
+# Loại bỏ thư mục download tự động của Soccerdata hoặc API
+downloaded_files/
+
+# === IDE & OS Files ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Streamlit ===
+.streamlit/config.toml
+.streamlit/static
